@@ -63,67 +63,39 @@
 {"aid": "21a658dc9117544a", "job": "research", "started_at": "2026-11-20T21:26:02+00:00", "finished_at": "2026-11-20T21:26:09+00:00", "status": "ok", "message": "40 predicciones nuevas, 53 evaluadas"}
 {"aid": "ed840d6557d9877c", "job": "news", "started_at": "2026-11-21T15:08:16+00:00", "finished_at": "2026-11-21T15:08:17+00:00", "status": "ok", "message": "2 noticias nuevas, 0 contradicciones marcadas"}
 {"aid": "d99c615fa49e14df", "job": "official", "started_at": "2026-11-21T15:08:17+00:00", "finished_at": "2026-11-21T15:08:19+00:00", "status": "ok", "message": "Fed 0 comunicados, SEC 0 presentaciones"}
-{"aid": "e45788c4867eda60", "job": "learning", "started_at": "2026-11-21T15:08:19+00:00", "finished_at": null, "status": "running", "message": null}
-{"aid": "e45788c4867eda60", "finished_at": "2026-11-21T15:08:31+00:00", "status": "ok", "message": "ma_crossover: sin cambios: no supera los criterios fuera de muestra; rsi_mean_reversion: sin cambios: no supera los criterios fuera de muestra; macd_trend: sin cambios: no supera los criterios fuera de muestra; momentum: sin cambios: no supera los criterios fuera de muestra; breakout: sin cambios: no supera los criterios fuera de muestra"}
-{"aid": "4923870734b11bcf", "job": "official", "started_at": "2026-11-23T06:25:39+00:00", "status": "running"}
-{"aid": "4923870734b11bcf", "finished_at": "2026-11-23T06:25:41+00:00", "status": "ok", "message": "Fed 0 comunicados, SEC 0 presentaciones"}
-{"aid": "c78ff46f402eabc6", "job": "news", "started_at": "2026-11-23T21:25:50+00:00", "status": "running"}
-{"aid": "c78ff46f402eabc6", "finished_at": "2026-11-23T21:25:51+00:00", "status": "ok", "message": "23 noticias nuevas, 0 contradicciones marcadas"}
-{"aid": "c7504b0ef40b7858", "job": "official", "started_at": "2026-11-23T21:25:51+00:00", "status": "running"}
-{"aid": "c7504b0ef40b7858", "finished_at": "2026-11-23T21:25:53+00:00", "status": "ok", "message": "Fed 0 comunicados, SEC 1 presentaciones"}
-{"aid": "7256e7ee94429dff", "job": "macro_calendar", "started_at": "2026-11-23T21:25:53+00:00", "status": "running"}
-{"aid": "7256e7ee94429dff", "finished_at": "2026-11-23T21:25:58+00:00", "status": "ok", "message": "FRED 4 observaciones, BLS 6 eventos"}
-{"aid": "3d11205b37aa0e8b", "job": "fundamentals", "started_at": "2026-11-23T21:25:58+00:00", "status": "running"}
-{"aid": "3d11205b37aa0e8b", "finished_at": "2026-11-23T21:26:00+00:00", "status": "ok", "message": "9 empresas"}
-{"aid": "cb3d68c54cd88434", "job": "paper_session", "started_at": "2026-11-23T21:26:00+00:00", "status": "running"}
-{"aid": "cb3d68c54cd88434", "finished_at": "2026-11-23T21:26:01+00:00", "status": "ok", "message": "1 \u00f3rdenes, 0 canceladas, bloqueo=None"}
-{"aid": "9c9910107341ffb3", "job": "research", "started_at": "2026-11-23T21:26:01+00:00", "status": "running"}
-{"aid": "9c9910107341ffb3", "finished_at": "2026-11-23T21:26:07+00:00", "status": "ok", "message": "40 predicciones nuevas, 49 evaluadas"}
-{"aid": "e252bc243ab4d456", "job": "news", "started_at": "2026-11-24T21:26:09+00:00", "status": "running"}
-{"aid": "e252bc243ab4d456", "finished_at": "2026-11-24T21:26:10+00:00", "status": "ok", "message": "20 noticias nuevas, 0 contradicciones marcadas"}
-{"aid": "7b44a2c61ff664d9", "job": "official", "started_at": "2026-11-24T21:26:10+00:00", "status": "running"}
-{"aid": "7b44a2c61ff664d9", "finished_at": "2026-11-24T21:26:13+00:00", "status": "ok", "message": "Fed 1 comunicados, SEC 1 presentaciones"}
-{"aid": "6c3b1fa3dddf4612", "job": "macro_calendar", "started_at": "2026-11-24T21:26:13+00:00", "status": "running"}
-{"aid": "6c3b1fa3dddf4612", "finished_at": "2026-11-24T21:26:18+00:00", "status": "ok", "message": "FRED 11 observaciones, BLS 6 eventos"}
-{"aid": "37de9596956e9307", "job": "fundamentals", "started_at": "2026-11-24T21:26:18+00:00", "status": "running"}
-{"aid": "37de9596956e9307", "finished_at": "2026-11-24T21:26:21+00:00", "status": "ok", "message": "9 empresas"}
-{"aid": "48b40898cad22d77", "job": "paper_session", "started_at": "2026-11-24T21:26:21+00:00", "status": "running"}
-{"aid": "48b40898cad22d77", "finished_at": "2026-11-24T21:26:22+00:00", "status": "ok", "message": "0 \u00f3rdenes, 0 canceladas, bloqueo=None"}
-{"aid": "e1ca85c28e6623bc", "job": "research", "started_at": "2026-11-24T21:26:22+00:00", "status": "running"}
-{"aid": "e1ca85c28e6623bc", "finished_at": "2026-11-24T21:26:27+00:00", "status": "ok", "message": "41 predicciones nuevas, 48 evaluadas"}
-{"aid": "7e0bd6810769c572", "job": "news", "started_at": "2026-11-25T21:26:12+00:00", "status": "running"}
-{"aid": "7e0bd6810769c572", "finished_at": "2026-11-25T21:26:12+00:00", "status": "ok", "message": "14 noticias nuevas, 0 contradicciones marcadas"}
-{"aid": "2c5a4586a11f9f77", "job": "official", "started_at": "2026-11-25T21:26:12+00:00", "status": "running"}
-{"aid": "2c5a4586a11f9f77", "finished_at": "2026-11-25T21:26:15+00:00", "status": "ok", "message": "Fed 2 comunicados, SEC 1 presentaciones"}
-{"aid": "c9a0f4cdc0403ae0", "job": "macro_calendar", "started_at": "2026-11-25T21:26:15+00:00", "status": "running"}
-{"aid": "c9a0f4cdc0403ae0", "finished_at": "2026-11-25T21:26:20+00:00", "status": "ok", "message": "FRED 6 observaciones, BLS 6 eventos"}
-{"aid": "0404b7552d43ad51", "job": "fundamentals", "started_at": "2026-11-25T21:26:20+00:00", "status": "running"}
-{"aid": "0404b7552d43ad51", "finished_at": "2026-11-25T21:26:22+00:00", "status": "ok", "message": "9 empresas"}
-{"aid": "51eab17e83780f32", "job": "paper_session", "started_at": "2026-11-25T21:26:22+00:00", "status": "running"}
-{"aid": "51eab17e83780f32", "finished_at": "2026-11-25T21:26:23+00:00", "status": "ok", "message": "0 \u00f3rdenes, 0 canceladas, bloqueo=None"}
-{"aid": "a5693993ede88712", "job": "research", "started_at": "2026-11-25T21:26:23+00:00", "status": "running"}
-{"aid": "a5693993ede88712", "finished_at": "2026-11-25T21:26:29+00:00", "status": "ok", "message": "41 predicciones nuevas, 47 evaluadas"}
-{"aid": "dba1b6e8e946329e", "job": "news", "started_at": "2026-11-26T21:26:26+00:00", "status": "running"}
-{"aid": "dba1b6e8e946329e", "finished_at": "2026-11-26T21:26:27+00:00", "status": "ok", "message": "20 noticias nuevas, 0 contradicciones marcadas"}
-{"aid": "ffb46b5482a78fec", "job": "official", "started_at": "2026-11-26T21:26:27+00:00", "status": "running"}
-{"aid": "ffb46b5482a78fec", "finished_at": "2026-11-26T21:26:29+00:00", "status": "ok", "message": "Fed 0 comunicados, SEC 0 presentaciones"}
-{"aid": "42c858597580e15e", "job": "macro_calendar", "started_at": "2026-11-26T21:26:29+00:00", "status": "running"}
-{"aid": "42c858597580e15e", "finished_at": "2026-11-26T21:26:34+00:00", "status": "ok", "message": "FRED 1 observaciones, BLS 6 eventos"}
-{"aid": "35a34a776735eeb4", "job": "fundamentals", "started_at": "2026-11-26T21:26:34+00:00", "status": "running"}
-{"aid": "35a34a776735eeb4", "finished_at": "2026-11-26T21:26:36+00:00", "status": "ok", "message": "9 empresas"}
-{"aid": "916d88a76f90272f", "job": "paper_session", "started_at": "2026-11-26T21:26:36+00:00", "status": "running"}
-{"aid": "916d88a76f90272f", "finished_at": "2026-11-26T21:26:38+00:00", "status": "ok", "message": "0 \u00f3rdenes, 0 canceladas, bloqueo=None"}
-{"aid": "f344611f1d4526aa", "job": "research", "started_at": "2026-11-26T21:26:38+00:00", "status": "running"}
-{"aid": "f344611f1d4526aa", "finished_at": "2026-11-26T21:26:45+00:00", "status": "ok", "message": "0 predicciones nuevas, 0 evaluadas"}
-{"aid": "9dc324f97f83997a", "job": "news", "started_at": "2026-11-27T21:26:03+00:00", "status": "running"}
-{"aid": "9dc324f97f83997a", "finished_at": "2026-11-27T21:26:03+00:00", "status": "ok", "message": "15 noticias nuevas, 0 contradicciones marcadas"}
-{"aid": "44dadcdd169a9fdf", "job": "official", "started_at": "2026-11-27T21:26:03+00:00", "status": "running"}
-{"aid": "44dadcdd169a9fdf", "finished_at": "2026-11-27T21:26:07+00:00", "status": "ok", "message": "Fed 0 comunicados, SEC 0 presentaciones"}
-{"aid": "b980493128e6fc29", "job": "macro_calendar", "started_at": "2026-11-27T21:26:07+00:00", "status": "running"}
-{"aid": "b980493128e6fc29", "finished_at": "2026-11-27T21:26:12+00:00", "status": "ok", "message": "FRED 8 observaciones, BLS 6 eventos"}
-{"aid": "6fe6ed8b02f40549", "job": "fundamentals", "started_at": "2026-11-27T21:26:12+00:00", "status": "running"}
-{"aid": "6fe6ed8b02f40549", "finished_at": "2026-11-27T21:26:14+00:00", "status": "ok", "message": "9 empresas"}
-{"aid": "2a54c56393cb98a1", "job": "paper_session", "started_at": "2026-11-27T21:26:14+00:00", "status": "running"}
-{"aid": "2a54c56393cb98a1", "finished_at": "2026-11-27T21:26:15+00:00", "status": "ok", "message": "1 \u00f3rdenes, 0 canceladas, bloqueo=None"}
-{"aid": "16ef362d0dfe6a57", "job": "research", "started_at": "2026-11-27T21:26:15+00:00", "status": "running"}
-{"aid": "16ef362d0dfe6a57", "finished_at": "2026-11-27T21:26:21+00:00", "status": "ok", "message": "43 predicciones nuevas, 41 evaluadas"}
+{"aid": "e45788c4867eda60", "job": "learning", "started_at": "2026-11-21T15:08:19+00:00", "finished_at": "2026-11-21T15:08:31+00:00", "status": "ok", "message": "ma_crossover: sin cambios: no supera los criterios fuera de muestra; rsi_mean_reversion: sin cambios: no supera los criterios fuera de muestra; macd_trend: sin cambios: no supera los criterios fuera de muestra; momentum: sin cambios: no supera los criterios fuera de muestra; breakout: sin cambios: no supera los criterios fuera de muestra"}
+{"aid": "4923870734b11bcf", "job": "official", "started_at": "2026-11-23T06:25:39+00:00", "finished_at": "2026-11-23T06:25:41+00:00", "status": "ok", "message": "Fed 0 comunicados, SEC 0 presentaciones"}
+{"aid": "c78ff46f402eabc6", "job": "news", "started_at": "2026-11-23T21:25:50+00:00", "finished_at": "2026-11-23T21:25:51+00:00", "status": "ok", "message": "23 noticias nuevas, 0 contradicciones marcadas"}
+{"aid": "c7504b0ef40b7858", "job": "official", "started_at": "2026-11-23T21:25:51+00:00", "finished_at": "2026-11-23T21:25:53+00:00", "status": "ok", "message": "Fed 0 comunicados, SEC 1 presentaciones"}
+{"aid": "7256e7ee94429dff", "job": "macro_calendar", "started_at": "2026-11-23T21:25:53+00:00", "finished_at": "2026-11-23T21:25:58+00:00", "status": "ok", "message": "FRED 4 observaciones, BLS 6 eventos"}
+{"aid": "3d11205b37aa0e8b", "job": "fundamentals", "started_at": "2026-11-23T21:25:58+00:00", "finished_at": "2026-11-23T21:26:00+00:00", "status": "ok", "message": "9 empresas"}
+{"aid": "cb3d68c54cd88434", "job": "paper_session", "started_at": "2026-11-23T21:26:00+00:00", "finished_at": "2026-11-23T21:26:01+00:00", "status": "ok", "message": "1 \u00f3rdenes, 0 canceladas, bloqueo=None"}
+{"aid": "9c9910107341ffb3", "job": "research", "started_at": "2026-11-23T21:26:01+00:00", "finished_at": "2026-11-23T21:26:07+00:00", "status": "ok", "message": "40 predicciones nuevas, 49 evaluadas"}
+{"aid": "e252bc243ab4d456", "job": "news", "started_at": "2026-11-24T21:26:09+00:00", "finished_at": "2026-11-24T21:26:10+00:00", "status": "ok", "message": "20 noticias nuevas, 0 contradicciones marcadas"}
+{"aid": "7b44a2c61ff664d9", "job": "official", "started_at": "2026-11-24T21:26:10+00:00", "finished_at": "2026-11-24T21:26:13+00:00", "status": "ok", "message": "Fed 1 comunicados, SEC 1 presentaciones"}
+{"aid": "6c3b1fa3dddf4612", "job": "macro_calendar", "started_at": "2026-11-24T21:26:13+00:00", "finished_at": "2026-11-24T21:26:18+00:00", "status": "ok", "message": "FRED 11 observaciones, BLS 6 eventos"}
+{"aid": "37de9596956e9307", "job": "fundamentals", "started_at": "2026-11-24T21:26:18+00:00", "finished_at": "2026-11-24T21:26:21+00:00", "status": "ok", "message": "9 empresas"}
+{"aid": "48b40898cad22d77", "job": "paper_session", "started_at": "2026-11-24T21:26:21+00:00", "finished_at": "2026-11-24T21:26:22+00:00", "status": "ok", "message": "0 \u00f3rdenes, 0 canceladas, bloqueo=None"}
+{"aid": "e1ca85c28e6623bc", "job": "research", "started_at": "2026-11-24T21:26:22+00:00", "finished_at": "2026-11-24T21:26:27+00:00", "status": "ok", "message": "41 predicciones nuevas, 48 evaluadas"}
+{"aid": "7e0bd6810769c572", "job": "news", "started_at": "2026-11-25T21:26:12+00:00", "finished_at": "2026-11-25T21:26:12+00:00", "status": "ok", "message": "14 noticias nuevas, 0 contradicciones marcadas"}
+{"aid": "2c5a4586a11f9f77", "job": "official", "started_at": "2026-11-25T21:26:12+00:00", "finished_at": "2026-11-25T21:26:15+00:00", "status": "ok", "message": "Fed 2 comunicados, SEC 1 presentaciones"}
+{"aid": "c9a0f4cdc0403ae0", "job": "macro_calendar", "started_at": "2026-11-25T21:26:15+00:00", "finished_at": "2026-11-25T21:26:20+00:00", "status": "ok", "message": "FRED 6 observaciones, BLS 6 eventos"}
+{"aid": "0404b7552d43ad51", "job": "fundamentals", "started_at": "2026-11-25T21:26:20+00:00", "finished_at": "2026-11-25T21:26:22+00:00", "status": "ok", "message": "9 empresas"}
+{"aid": "51eab17e83780f32", "job": "paper_session", "started_at": "2026-11-25T21:26:22+00:00", "finished_at": "2026-11-25T21:26:23+00:00", "status": "ok", "message": "0 \u00f3rdenes, 0 canceladas, bloqueo=None"}
+{"aid": "a5693993ede88712", "job": "research", "started_at": "2026-11-25T21:26:23+00:00", "finished_at": "2026-11-25T21:26:29+00:00", "status": "ok", "message": "41 predicciones nuevas, 47 evaluadas"}
+{"aid": "dba1b6e8e946329e", "job": "news", "started_at": "2026-11-26T21:26:26+00:00", "finished_at": "2026-11-26T21:26:27+00:00", "status": "ok", "message": "20 noticias nuevas, 0 contradicciones marcadas"}
+{"aid": "ffb46b5482a78fec", "job": "official", "started_at": "2026-11-26T21:26:27+00:00", "finished_at": "2026-11-26T21:26:29+00:00", "status": "ok", "message": "Fed 0 comunicados, SEC 0 presentaciones"}
+{"aid": "42c858597580e15e", "job": "macro_calendar", "started_at": "2026-11-26T21:26:29+00:00", "finished_at": "2026-11-26T21:26:34+00:00", "status": "ok", "message": "FRED 1 observaciones, BLS 6 eventos"}
+{"aid": "35a34a776735eeb4", "job": "fundamentals", "started_at": "2026-11-26T21:26:34+00:00", "finished_at": "2026-11-26T21:26:36+00:00", "status": "ok", "message": "9 empresas"}
+{"aid": "916d88a76f90272f", "job": "paper_session", "started_at": "2026-11-26T21:26:36+00:00", "finished_at": "2026-11-26T21:26:38+00:00", "status": "ok", "message": "0 \u00f3rdenes, 0 canceladas, bloqueo=None"}
+{"aid": "f344611f1d4526aa", "job": "research", "started_at": "2026-11-26T21:26:38+00:00", "finished_at": "2026-11-26T21:26:45+00:00", "status": "ok", "message": "0 predicciones nuevas, 0 evaluadas"}
+{"aid": "9dc324f97f83997a", "job": "news", "started_at": "2026-11-27T21:26:03+00:00", "finished_at": "2026-11-27T21:26:03+00:00", "status": "ok", "message": "15 noticias nuevas, 0 contradicciones marcadas"}
+{"aid": "44dadcdd169a9fdf", "job": "official", "started_at": "2026-11-27T21:26:03+00:00", "finished_at": "2026-11-27T21:26:07+00:00", "status": "ok", "message": "Fed 0 comunicados, SEC 0 presentaciones"}
+{"aid": "b980493128e6fc29", "job": "macro_calendar", "started_at": "2026-11-27T21:26:07+00:00", "finished_at": "2026-11-27T21:26:12+00:00", "status": "ok", "message": "FRED 8 observaciones, BLS 6 eventos"}
+{"aid": "6fe6ed8b02f40549", "job": "fundamentals", "started_at": "2026-11-27T21:26:12+00:00", "finished_at": "2026-11-27T21:26:14+00:00", "status": "ok", "message": "9 empresas"}
+{"aid": "2a54c56393cb98a1", "job": "paper_session", "started_at": "2026-11-27T21:26:14+00:00", "finished_at": "2026-11-27T21:26:15+00:00", "status": "ok", "message": "1 \u00f3rdenes, 0 canceladas, bloqueo=None"}
+{"aid": "16ef362d0dfe6a57", "job": "research", "started_at": "2026-11-27T21:26:15+00:00", "finished_at": "2026-11-27T21:26:21+00:00", "status": "ok", "message": "43 predicciones nuevas, 41 evaluadas"}
+{"aid": "8a874adf9b62beab", "job": "news", "started_at": "2026-11-28T15:08:33+00:00", "finished_at": "2026-11-28T15:08:33+00:00", "status": "ok", "message": "9 noticias nuevas, 0 contradicciones marcadas"}
+{"aid": "6a17a833bb7ac7fd", "job": "official", "started_at": "2026-11-28T15:08:33+00:00", "finished_at": "2026-11-28T15:08:36+00:00", "status": "ok", "message": "Fed 0 comunicados, SEC 0 presentaciones"}
+{"aid": "a6195387e0af25d7", "job": "learning", "started_at": "2026-11-28T15:08:36+00:00", "finished_at": null, "status": "running", "message": null}
+{"aid": "a6195387e0af25d7", "finished_at": "2026-11-28T15:08:46+00:00", "status": "ok", "message": "ma_crossover: sin cambios: no supera los criterios fuera de muestra; rsi_mean_reversion: sin cambios: no supera los criterios fuera de muestra; macd_trend: sin cambios: no supera los criterios fuera de muestra; momentum: sin cambios: no supera los criterios fuera de muestra; breakout: sin cambios: no supera los criterios fuera de muestra"}
